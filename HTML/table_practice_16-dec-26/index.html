@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table practice</title>
+</head>
+<style>
+    /* #amnt{
+        border:none;
+        border-bottom-width: 1px;
+        border-bottom-color: black;
+        border-bottom-style: dotted;
+        border-bottom:4px solid red;
+    } */
+     td{
+        width:20px;
+     }
+</style>
+<body>
+    <h1>table practice</h1>
+    <table border="1">
+        <tr>
+            <thead>
+                <th>
+                    name
+                </th>
+                <th colspan="2">
+                    class
+                </th>
+                <th>
+                    cont
+                </th>
+            </thead>
+        </tr>
+        <tbody>
+            <tr>
+                <td>ibrahim</td>
+                <td>matric</td>
+                <td rowspan="2">seventh</td>
+                <td>12332423</td>
+            </tr>
+            <tr>
+                <td>ali</td>
+                <td>ninth</td>
+                <!-- <td>321</td> -->
+                <td>3422332</td>
+            </tr>
+        </tbody>
+        <tfoot>
+        </tfoot>
+        <table></table>
+        <tr></tr>
+        <td></td>
+        <th></th>
+        <thead></thead>
+    </table>
+    <!-- table with semantic tags -->
+    <!-- <table border="1" cellpadding="10" cellspacing="5">
+        <thead>
+            <tr>
+                <th style="margin:200px;">name</th>
+                <th id="amnt">amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    ali
+                </td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>
+                    ali
+                </td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>
+                    ali
+                </td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>
+                    ali
+                </td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>
+                    ali
+                </td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>
+                    ali
+                </td>
+                <td>500</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>total</th>
+                <td>3000</td>
+            </tr>
+        </tfoot>
+    </table> -->
+
+<h1>school exam datesheet</h1>
+<table border="1" cellpadding="4">
+    <tr>
+        <th>Date</th>
+        <th>Day</th>
+        <th>break</th>
+        <th>Subject</th>
+        <th>Time</th>
+    </tr>
+    <tr>
+        <td>20 dec</td>
+        <td>monday</td>
+        <td>namaz</td>
+        <td>engli</td>
+        <td>9am - 10am </td>
+    </tr>
+    <tr>
+        <td>21 dec</td>
+        <td colspan="3" style="text-align: center;">tuesday</td>
+    </tr>
+    <tr>
+        <td>22 dec</td>
+        <td>monday</td>
+         <td></td>
+        <td rowspan="2">maths</td>
+        <td rowspan="2">9am - 10am </td>
+    </tr>
+    <tr>
+        <td>23 dec</td>
+        <td>thursday</td>
+    </tr>
+    <tr>
+        <td>24 dec</td>
+        <td>friday</td>
+        <td></td>
+        <td>urdu</td>
+        <td>9am - 10am </td>
+    </tr>
+</table>
+
+
+
+
+
+
+
+</body>
+
+</html>
