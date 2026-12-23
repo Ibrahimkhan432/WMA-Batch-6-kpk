@@ -3,37 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>forms</title>
+    <title>form detail</title>
 </head>
 <body>
-    <h1>Form</h1>
-    <form action="">
+    <h1>form in detail</h1>
+    <form action="https://mongodb:server(location of the server)" method="post">
+          <input type="password" placeholder="enter your password">
 
-<input type="text" placeholder="enter your name"/>
-<br>
-<input type="email" placeholder="enter your email"/>
-<br>
-<input type="password" placeholder="password"/>
-<br>
-<input type="button"/>
-<br>
-<input type="file"/>
+          <input type="radio" name="gender" id="male" value="male">
+         <label for="male">male</label>
 
-<input type="radio" name="gnr">
-<label for="gender">male</label>
-<input type="radio" name="gnr">
-<label for="gender">female</label>
-<input type="radio" name="gnr">
-<label for="gender">not specified</label>
+          <input type="radio" name="gender" id="female" value="female">
+          <label for="female">female</label>
+        
 
-<h6>choose your subjects</h6>
-<input type="checkbox">
-<label for="">english</label>
-<input type="checkbox">
-<label for="">maths</label>
-<input type="checkbox">
-<input type="checkbox">
+          <input type="radio" name="gender" id="not specified" value="notspecified">
+          <label for="notspecified">not specified</label>
 
-    </form>
+<h1>which city do you like the most</h1>
+
+<input type="radio" name="city" value="karachi">
+<label for=""> i love karachi</label>
+
+
+<input type="radio" name="city" value="peshawar" checked>
+<label for=""> i love peshawar</label>
+
+<input type="radio" name="city" value="islamabad">
+<label for=""> i love islamabad</label>
+
+<input type="submit">
+
+
+<!-- thank you for selecting (city)
+you clicked on (value) -->
+
+
+<!-- server
+city=karachi (if city==karachi (welcome to karachi))
+city=peshawar (if city==peshawar (welcome to peshawar))
+city=islamabad -->
+
+<!-- <input type="text" placeholder="enter y name"
+maxlength="15"
+size="10"
+> -->
+<br>
+</form>
+<form action="">
+    <input type="email" placeholder="enter your email">
+    <input type="submit">
+    <!-- regex -->
+     <br>
+<label for="">password</label>
+ <input type="password">
+
+<textarea name="" id="" rows="5" cols="10" placeholder="comments...">
+</textarea>
+
+<input type="checkbox" name="" id="a">
+a
+<input type="checkbox" name="" id="">
+b
+<input type="checkbox" name="" id="">
+c
+
+<select name="" id="">
+    <option value="">india</option>
+    <option value="">switzerland</option>
+    <option value="" selected>pakistan</option>
+<option value="">afghanistan</option>
+<option value="">canada</option>
+</select>
+<!-- multiple -->
+<select name="" id="" multiple="multiple" size="1">
+    <option value="">html</option>
+    <option value="">css</option>
+    <option value="">jss</option>
+    <option value="">cpp</option>
+    <option value="">python</option>
+    <option value="">php</option>
+    <option value="">c#</option>
+</select>
+
+
+<input type="file" name="" id="">
+<input type="submit" value="click">
+<br>
+<input type="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08uDn4bk-cDk_1mJVXvarLSUmDtZcTHwH5GwHM7cZ_A&s=10" width="100px" height="100px">
+
+<input type="date">
+
+<button>delete <img src="https://cdn-icons-png.flaticon.com/512/6861/6861362.png" alt="" width="10px" height="10px"></button>
+<br>
+<input type="hidden" name="peshawar">
+</form>
+
+<!-- group form -->
+<form action="">
+<fieldset>
+    <legend>Personal Information</legend>
+<input type="text" placeholder="name">
+<br>
+<input type="text" placeholder="eamil" required>
+<br>
+<input type="text" placeholder="contact">
+<input type="submit">
+</fieldset>
+</form>
+
+
+<input type="search" name="search">
+<input type="submit" value="search">
+
+
+
+
 </body>
 </html>
