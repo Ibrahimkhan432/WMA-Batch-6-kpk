@@ -1,0 +1,67 @@
+/* #head {
+    color: red;
+    background-color: green;
+}
+
+.head2 {
+    font-size: 60px;
+}
+
+h1,
+p {}
+
+#head {
+    color: blue;
+}
+
+h1#head {
+    color: red;
+}
+
+* {
+    color: pink;
+}
+
+h1,
+h2,
+p {
+    color: brown;
+}
+
+h1.hea {
+    font-family: 'Courier New', Courier, monospace;
+} */
+
+/* div > p {
+    color: aqua;
+} */
+
+ /* div p{
+    color: aquamarine;
+} */
+
+/* h1+p{
+    color: red;
+} */
+/* h1~p{
+    color: red;
+} */
+/* p{
+    color: red !important;
+}
+#par{
+    color: blue;
+} */
+ *{
+    color: blue;
+ }
+#div1{
+    color: red;
+    font-size: 60px;
+}
+#p1{
+color: inherit;
+font-size: inherit;
+}
+
+
